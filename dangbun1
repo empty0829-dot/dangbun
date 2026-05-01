@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>당분탐험가</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Pretendard', sans-serif;
+  background: #fff7f2;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #ffd6e0, #ffe9d6);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+header p {
+  font-size: 16px;
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 10px;
+  font-size: 14px;
+}
+
+.youtube {
+  text-align: center;
+}
+
+iframe {
+  width: 100%;
+  max-width: 600px;
+  height: 340px;
+  border-radius: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1. 메인 -->
+<header>
+  <h1>🍰 당분탐험가</h1>
+  <p>베이킹과 카페 탐험을 사랑하는 중2의 달콤한 기록</p>
+</header>
+
+<!-- 2. 베이킹 -->
+<section class="section">
+  <h2>🍪 베이킹 기록</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31">
+      <p>초코칩 쿠키 🍫</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f">
+      <p>딸기 생크림 케이크 🍓</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476d">
+      <p>브라우니 🍫</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- 3. 카페 탐험 -->
+<section class="section">
+  <h2>☕ 카페 탐험</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+      <p>케이크 맛집 카페 🎂</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+      <p>두툼 쿠키 카페 🍪</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550317138-10000687a72b">
+      <p>샌드위치 카페 🥪</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- 4. 유튜브 -->
+<section class="section youtube">
+  <h2>📺 유튜브</h2>
+  <p>초코 바스크 치즈케이크 만들기</p>
+
+  <iframe src="https://www.youtube.com/embed/6xgO1gZbE4Q"
+  allowfullscreen></iframe>
+</section>
+
+<!-- 5. 꿈 -->
+<section class="section">
+  <h2>🌷 나의 꿈</h2>
+  <p style="text-align:center;">
+    나만의 디저트 카페를 여는 것이 꿈이에요 💕
+  </p>
+</section>
+
+<footer>
+  © 당분탐험가
+</footer>
+
+</body>
+</html>
